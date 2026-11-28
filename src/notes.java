@@ -1,0 +1,5 @@
+/*
+   String buffer and String bulider
+   then manin diffrence is string buffer  is  Thread safe and
+   str builder is not thread safe
+ */
