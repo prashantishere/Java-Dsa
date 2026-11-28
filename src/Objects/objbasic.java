@@ -50,6 +50,10 @@ public class objbasic {
         t1.marks = 56;
         System.out.println(students[0].name );
         System.out.println(t1.name );
+        System.out.println(students[1].name );
+        System.out.println(students[2].name );
+        System.out.println(students[0].rollno);
+
   //      System.out.println(s1.name +":" + s1.rollno);  // this is used to manually print value single
 
 //        for(int i=0; i<3; i++){
@@ -63,12 +67,12 @@ public class objbasic {
 //            System.out.println(std.name +":" + std.marks);
 //        }
 
-        StringBuffer sb = new StringBuffer(" ");
+        //StringBuffer sb = new StringBuffer(" ");
 
        // sb = "prashant";
-        sb.append("prashant");
-       StringBuffer reverse =  sb.reverse();
-        System.out.println(reverse);
+//        sb.append("prashant");
+//       StringBuffer reverse =  sb.reverse();
+//        System.out.println(reverse);
 
     }
 }
