@@ -50,92 +50,94 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.AbsoluteValue.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AddTwoArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AllSubstring.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Alphabet.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ApOperation.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AreaOfCircle.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ArithmaticOperation.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Bubblesorting.executor&quot;: &quot;Run&quot;,
-    &quot;Application.BuiltIn.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Builtin.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CharDataType.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ClassAndObject.Demo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Count_Vovel.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DescendingBinary.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DigitSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FloydTriangle.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Frontend.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GFG.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HelloYashikaaa.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HollowRec.executor&quot;: &quot;Run&quot;,
-    &quot;Application.HomeWork.executor&quot;: &quot;Run&quot;,
-    &quot;Application.If.executor&quot;: &quot;Run&quot;,
-    &quot;Application.If_Else.If_Else.executor&quot;: &quot;Run&quot;,
-    &quot;Application.If_Else.executor&quot;: &quot;Run&quot;,
-    &quot;Application.InputAndoutput (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.InputAndoutput.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LeetcodeQues.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.OutputArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Pattern_practice.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PermutationAndCombination.executor&quot;: &quot;Run&quot;,
-    &quot;Application.PrintingNumber.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Pyramid.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Recursion.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RelationalOperators.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReverseArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.RowAndMax_Element.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Row_transpose.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StarPlus.executor&quot;: &quot;Run&quot;,
-    &quot;Application.StringToCharArray.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Stringparshing.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Transpose_Matrix.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TypeCast.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VariableBasics.executor&quot;: &quot;Run&quot;,
-    &quot;Application.arrayBasics.executor&quot;: &quot;Run&quot;,
-    &quot;Application.degree90rotate.executor&quot;: &quot;Run&quot;,
-    &quot;Application.number.executor&quot;: &quot;Run&quot;,
-    &quot;Application.objbasic.executor&quot;: &quot;Run&quot;,
-    &quot;Application.objj.executor&quot;: &quot;Run&quot;,
-    &quot;Application.peakelementinMountain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.practice.executor&quot;: &quot;Run&quot;,
-    &quot;Application.practicee (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.practicee.executor&quot;: &quot;Run&quot;,
-    &quot;Application.rectangle.executor&quot;: &quot;Run&quot;,
-    &quot;Application.recursionn.executor&quot;: &quot;Run&quot;,
-    &quot;Application.triangle.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/shubh/IdeaProjects/tayyari_DSA&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.completion.inline&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AbsoluteValue.executor": "Run",
+    "Application.AddTwoArray.executor": "Run",
+    "Application.AllSubstring.executor": "Run",
+    "Application.Alphabet.executor": "Run",
+    "Application.ApOperation.executor": "Run",
+    "Application.AreaOfCircle.executor": "Run",
+    "Application.ArithmaticOperation.executor": "Run",
+    "Application.Arraysusingrec.executor": "Run",
+    "Application.Bubblesorting.executor": "Run",
+    "Application.BuiltIn.executor": "Run",
+    "Application.Builtin.executor": "Run",
+    "Application.CharDataType.executor": "Run",
+    "Application.ClassAndObject.Demo.executor": "Run",
+    "Application.Count_Vovel.executor": "Run",
+    "Application.Demo.executor": "Run",
+    "Application.DescendingBinary.executor": "Run",
+    "Application.DigitSum.executor": "Run",
+    "Application.FloydTriangle.executor": "Run",
+    "Application.Frontend.executor": "Run",
+    "Application.GFG.executor": "Run",
+    "Application.HelloYashikaaa.executor": "Run",
+    "Application.HollowRec.executor": "Run",
+    "Application.HomeWork.executor": "Run",
+    "Application.If.executor": "Run",
+    "Application.If_Else.If_Else.executor": "Run",
+    "Application.If_Else.executor": "Run",
+    "Application.InputAndoutput (1).executor": "Run",
+    "Application.InputAndoutput.executor": "Run",
+    "Application.LeetcodeQues.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.OutputArray.executor": "Run",
+    "Application.Pattern_practice.executor": "Run",
+    "Application.PermutationAndCombination.executor": "Run",
+    "Application.PrintingNumber.executor": "Run",
+    "Application.Pyramid.executor": "Run",
+    "Application.Recursion.executor": "Run",
+    "Application.RelationalOperators.executor": "Run",
+    "Application.ReverseArray.executor": "Run",
+    "Application.RowAndMax_Element.executor": "Run",
+    "Application.Row_transpose.executor": "Run",
+    "Application.StarPlus.executor": "Run",
+    "Application.StringToCharArray.executor": "Run",
+    "Application.Stringparshing.executor": "Run",
+    "Application.Transpose_Matrix.executor": "Run",
+    "Application.TypeCast.executor": "Run",
+    "Application.VariableBasics.executor": "Run",
+    "Application.arrayBasics.executor": "Run",
+    "Application.club.executor": "Run",
+    "Application.degree90rotate.executor": "Run",
+    "Application.number.executor": "Run",
+    "Application.objbasic.executor": "Run",
+    "Application.objj.executor": "Run",
+    "Application.peakelementinMountain.executor": "Run",
+    "Application.practice.executor": "Run",
+    "Application.practicee (1).executor": "Run",
+    "Application.practicee.executor": "Run",
+    "Application.rectangle.executor": "Run",
+    "Application.recursionn.executor": "Run",
+    "Application.triangle.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/shubh/IdeaProjects/tayyari_DSA",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "editor.preferences.completion.inline",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
-  <component name="RunManager" selected="Application.triangle">
-    <configuration name="ClassAndObject.Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="ClassAndObject.Demo" />
+}]]></component>
+  <component name="RunManager" selected="Application.club">
+    <configuration name="Arraysusingrec" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Recursion.Arraysusingrec" />
       <module name="tayyari_DSA" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="ClassAndObject.*" />
+          <option name="PATTERN" value="Recursion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -156,12 +158,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="number" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Recursion.number" />
+    <configuration name="club" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Knowledge.club" />
       <module name="tayyari_DSA" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Recursion.*" />
+          <option name="PATTERN" value="Knowledge.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -169,12 +171,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="objbasic" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Objects.objbasic" />
+    <configuration name="number" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Recursion.number" />
       <module name="tayyari_DSA" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Objects.*" />
+          <option name="PATTERN" value="Recursion.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -197,11 +199,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.club" />
+        <item itemvalue="Application.Arraysusingrec" />
         <item itemvalue="Application.triangle" />
         <item itemvalue="Application.number" />
         <item itemvalue="Application.Pyramid" />
-        <item itemvalue="Application.objbasic" />
-        <item itemvalue="Application.ClassAndObject.Demo" />
       </list>
     </recent_temporary>
   </component>
@@ -392,7 +394,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/Patterns/triangle.java</url>
           <line>91</line>
-          <properties class="triangle" method="main">
+          <properties class="Patterns.triangle" method="main">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>

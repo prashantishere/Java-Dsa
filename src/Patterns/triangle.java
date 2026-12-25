@@ -88,7 +88,7 @@ public class triangle {
 //        for(int ele : helper){
 //            System.out.print(ele);
 //    }
-    }
+   // }
     public static void main(String[] args) {
          int a =5;
         // invtriangle();
