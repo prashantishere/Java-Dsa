@@ -7,15 +7,33 @@ public class club {
 //      Scanner sc = new Scanner(System.in);
 //        System.out.print("Enter n:");
 //        int n = sc.nextInt();
-          int n =5;
-        day12(n);
+          int n =2;
+        pip(n);
     }
 
+    private static void day13(int n) {
+
+        int fact =1;
+        for(int i=1; i<=n; i++){
+            fact *= i;
+        }
+        System.out.print("factorial :"+ fact);
+    }
+
+         static void pip(int n){
+            if(n==0) return;
+             System.out.print(n +" ");
+             pip(n-1);
+             System.out.print(n +" ");
+             pip(n-1);
+             System.out.print(n-1+ " ");
+
+         }
     static void day12(int n){
         int sum =0;
         for(int i=1; i<=n; ){
             System.out.print(i +" ");
-            sum += i;
+            if(i % 2 == 0) sum += i;
             i++;
         }
         System.out.println();
